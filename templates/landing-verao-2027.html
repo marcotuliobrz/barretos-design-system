@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verão no Thermas 2027 · Barretos Country</title>
+  <meta name="description" content="Garanta seu ingresso da temporada de verão 2027 do Barretos Country Thermas Park. Antecipado com até 25% off.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&display=swap">
+  <style>
+    :root {
+      --ink:#303A42; --ink-2:#4A5560; --ink-soft:#677380; --muted:#869099;
+      --paper:#FBF6E7; --paper-2:#F4EEDE; --surface:#FEFCF4; --surface-2:#F4EEDE;
+      --line:#E0D9C5;
+      --primary:oklch(46% 0.140 277); --primary-strong:oklch(38% 0.130 277); --primary-soft:#E8EAF6;
+      --aqua:oklch(50% 0.130 250); --aqua-deep:#1E3A6B;
+      --sun:oklch(76% 0.170 65); --sun-strong:oklch(68% 0.190 55);
+      --green:oklch(55% 0.155 152); --green-soft:#E8F5EB;
+      --on-primary:#FAFBFE; --on-dark:#FAF5E6; --on-sun:#5C3A12;
+      --font-ui:'Switzer',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+      --font-mono:'Geist Mono',ui-monospace,Menlo,monospace;
+      --t-fast:120ms cubic-bezier(.2,.7,.3,1);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--paper);color:var(--ink);font-family:var(--font-ui);font-size:15px;-webkit-font-smoothing:antialiased}
+    h1,h2,h3{font-weight:700;letter-spacing:-0.025em;color:var(--ink)}
+    a{color:inherit;text-decoration:none}
+    img,svg{display:block;max-width:100%}
+    button{font:inherit;cursor:pointer;border:0}
+
+    /* Header */
+    .nav{position:sticky;top:0;z-index:30;background:color-mix(in oklch,var(--surface) 92%,transparent);backdrop-filter:saturate(140%) blur(10px);-webkit-backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line)}
+    .nav-in{width:min(100%,1120px);margin:0 auto;padding:12px 24px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:20px}
+    .brand{display:inline-flex;align-items:center;gap:10px;font-weight:700}
+    .brand-mark{width:32px;height:32px;display:grid;place-items:center;border-radius:10px;background:var(--primary-soft);color:var(--primary);font-weight:800}
+    .brand span{display:block;font-size:9px;text-transform:uppercase;letter-spacing:.10em;color:var(--muted);margin-top:1px}
+    .nav-links{display:flex;gap:4px;justify-content:center}
+    .nav-links a{padding:8px 14px;border-radius:999px;color:var(--ink-2);font-weight:600;font-size:13px;transition:background var(--t-fast),color var(--t-fast)}
+    .nav-links a:hover{background:var(--surface-2);color:var(--ink)}
+    .cta-pill{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;background:var(--primary);color:var(--on-primary);font-weight:700;font-size:13px;box-shadow:0 4px 14px oklch(46% .14 277 / .26);transition:background var(--t-fast)}
+    .cta-pill:hover{background:var(--primary-strong)}
+
+    /* Hero */
+    .hero{position:relative;isolation:isolate;min-height:clamp(560px,80vh,780px);overflow:hidden;color:var(--on-dark);display:grid;grid-template-rows:1fr auto}
+    .hero-bg{position:absolute;inset:-10% 0;z-index:-1;background:url('https://static.wixstatic.com/media/dd4b2b_6f153f29198943f1a939f0ec4b51dafa~mv2.jpg/v1/fill/w_2000,h_1100,al_c,q_85,enc_auto/piscinas.jpg') center/cover}
+    .hero::before{content:'';position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,oklch(15% .02 240 / .25),oklch(15% .02 240 / .80)),linear-gradient(135deg,oklch(40% .12 277 / .42),transparent 60%)}
+    .hero-in{position:relative;z-index:2;width:min(100%,1120px);margin:0 auto;padding:64px 24px 40px;display:grid;align-content:end;gap:18px}
+    .countdown{display:inline-flex;align-items:center;gap:10px;width:max-content;padding:7px 14px;border-radius:999px;background:oklch(98% .005 80 / .14);border:1px solid oklch(98% .005 80 / .26);backdrop-filter:blur(8px);font-family:var(--font-mono);font-weight:600;font-size:13px}
+    .countdown b{color:var(--sun)}
+    .hero h1{font-size:clamp(40px,8.5vw,108px);line-height:0.92;letter-spacing:-0.045em;color:var(--on-dark);max-width:14ch}
+    .hero h1 span{display:block;opacity:0;transform:translateY(110px) scale(0.88);filter:blur(14px);animation:up 1400ms cubic-bezier(.16,.84,.32,1) forwards}
+    .hero h1 span:nth-child(1){animation-delay:200ms}
+    .hero h1 span:nth-child(2){animation-delay:420ms}
+    .hero h1 span:nth-child(3){animation-delay:640ms}
+    .hero h1 em{font-style:italic;color:var(--sun)}
+    @keyframes up{0%{opacity:0;transform:translateY(110px) scale(0.88);filter:blur(14px)}60%{opacity:1}100%{opacity:1;transform:none;filter:blur(0)}}
+    .hero p{max-width:540px;color:oklch(98% .005 80 / .88);font-size:clamp(15px,1.6vw,17px);line-height:1.5}
+    .hero-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+    .cta-primary{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;background:var(--primary);color:var(--on-primary);font-weight:700;font-size:14px;box-shadow:0 12px 26px oklch(46% .14 277 / .30);transition:transform 120ms,background 120ms}
+    .cta-primary:hover{background:var(--primary-strong);transform:translateY(-1px)}
+    .cta-glass{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 22px;border-radius:999px;background:oklch(98% .005 80 / .14);color:var(--on-dark);border:1px solid oklch(98% .005 80 / .26);backdrop-filter:blur(10px);font-weight:600;font-size:13px}
+    .marquee{overflow:hidden;border-top:1px solid oklch(98% .005 80 / .14);border-bottom:1px solid oklch(98% .005 80 / .14);background:oklch(15% .02 240 / .42);backdrop-filter:blur(10px)}
+    .marquee-track{display:flex;align-items:center;gap:28px;padding:12px 0;width:max-content;animation:mq 36s linear infinite;color:oklch(98% .005 80 / .82);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.12em}
+    .marquee-track i{color:var(--sun);font-style:normal}
+    @keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+    /* Reveal */
+    .reveal{opacity:0;transform:translateY(72px) scale(0.96);transition:opacity 900ms cubic-bezier(.16,.84,.32,1),transform 1100ms cubic-bezier(.16,.84,.32,1)}
+    .reveal.in{opacity:1;transform:none}
+    @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none}.hero h1 span{opacity:1;transform:none;filter:none;animation:none}.marquee-track{animation:none}}
+
+    /* Pacotes */
+    .pkg-head{width:min(100%,880px);margin:64px auto 24px;padding:0 24px;text-align:center}
+    .eyebrow{display:inline-block;padding:5px 12px;border-radius:999px;background:var(--primary-soft);color:var(--primary);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.10em}
+    .pkg-head h2{margin-top:12px;font-size:clamp(28px,4vw,44px);line-height:1.05}
+    .pkg-head p{margin-top:8px;color:var(--ink-soft);font-size:16px;line-height:1.5}
+    .pkgs{width:min(100%,1120px);margin:0 auto 56px;padding:0 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .pkg{position:relative;border:1px solid var(--line);background:var(--surface);border-radius:18px;padding:24px;display:grid;gap:12px;transition:transform var(--t-fast),box-shadow var(--t-fast)}
+    .pkg:hover{transform:translateY(-3px);box-shadow:0 14px 32px oklch(20% .04 70 / .08)}
+    .pkg.is-featured{border:2px solid var(--primary);box-shadow:0 18px 40px oklch(46% .14 277 / .14)}
+    .pkg .tag{position:absolute;top:-12px;left:24px;padding:5px 12px;border-radius:999px;background:var(--sun);color:var(--on-sun);font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+    .pkg h3{font-size:20px;letter-spacing:-0.02em}
+    .pkg .price{display:flex;align-items:baseline;gap:6px}
+    .pkg .price s{color:var(--muted);font-size:14px;text-decoration:line-through}
+    .pkg .price strong{font-family:var(--font-mono);font-size:36px;font-weight:600;color:var(--sun-strong);letter-spacing:-0.02em;font-variant-numeric:tabular-nums}
+    .pkg .price small{color:var(--muted);font-size:12px}
+    .pkg ul{list-style:none;display:grid;gap:8px;margin-top:4px;color:var(--ink-2);font-size:14px;line-height:1.5}
+    .pkg ul li{padding-left:22px;position:relative}
+    .pkg ul li::before{content:'✓';position:absolute;left:0;top:0;width:16px;height:16px;display:grid;place-items:center;border-radius:50%;background:var(--green-soft);color:var(--green);font-size:11px;font-weight:700}
+    .pkg button{margin-top:8px;padding:12px 18px;border-radius:999px;background:var(--primary);color:var(--on-primary);font-weight:700;font-size:13px}
+    .pkg.is-featured button{background:var(--primary-strong)}
+    .pkg button:hover{background:var(--primary-strong)}
+
+    /* CTA strip */
+    .strip{position:relative;isolation:isolate;overflow:hidden;width:min(100%,1120px);margin:0 auto 64px;padding:48px 32px;border-radius:24px;background:linear-gradient(135deg,var(--aqua-deep) 0%,var(--primary) 100%);color:var(--on-dark)}
+    .strip::after{content:'';position:absolute;right:-60px;top:-60px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,color-mix(in oklch,var(--sun) 55%,transparent),transparent 65%);z-index:-1}
+    .strip h2{color:var(--on-dark);font-size:clamp(24px,3.5vw,36px);line-height:1.1;max-width:18ch}
+    .strip p{margin-top:8px;color:oklch(98% .005 80 / .85);max-width:36ch;font-size:15px}
+    .strip .cta-primary{margin-top:18px}
+
+    /* Footer */
+    .footer{margin:0 24px 24px;padding:32px 28px 16px;border-radius:16px;background:var(--aqua-deep);color:oklch(98% .005 80 / .88)}
+    .ft-grid{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:24px;padding-bottom:24px;border-bottom:1px solid oklch(98% .005 80 / .12)}
+    .ft-grid p{color:oklch(98% .005 80 / .82);font-size:13px;line-height:1.55}
+    .ft-label{display:block;margin-bottom:4px;color:oklch(98% .005 80 / .56);font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.10em}
+    .ft-link{display:inline-block;padding:2px 0;color:oklch(98% .005 80 / .88);font-size:13px;font-weight:500}
+    .ft-link:hover{color:var(--on-dark);text-decoration:underline;text-underline-offset:3px}
+    .ft-bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:16px}
+    .ft-bot small{color:oklch(98% .005 80 / .58);font-size:11px}
+    .ft-bot a{color:oklch(98% .005 80 / .72);font-size:11px}
+
+    @media (max-width:1180px){.nav-links{display:none}.pkgs{grid-template-columns:1fr 1fr}}
+    @media (max-width:720px){
+      .hero-in{padding:36px 16px 24px}
+      .hero h1{font-size:clamp(32px,11vw,56px)}
+      .pkgs{grid-template-columns:1fr}
+      .ft-grid{grid-template-columns:1fr;gap:16px}
+      .strip{margin:0 16px 32px;padding:32px 20px;border-radius:18px}
+      .hero-actions{flex-direction:column}
+      .hero-actions .cta-primary,.hero-actions .cta-glass{width:100%;justify-content:center}
+      .footer{margin:0 16px 16px}
+    }
+  </style>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav-in">
+      <a class="brand"><span class="brand-mark">▲</span><div><strong>Barretos Country</strong><span>Thermas Park</span></div></a>
+      <nav class="nav-links">
+        <a href="#pacotes">Pacotes</a>
+        <a href="#atracoes">Atrações</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button class="cta-pill">🌞 Comprar</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-in">
+      <div class="countdown">🔥 Tarifa promo termina em <b>14d 06h 22m</b></div>
+      <h1>
+        <span>Verão.</span>
+        <span>Água quente.</span>
+        <span><em>Sem fila.</em></span>
+      </h1>
+      <p>Temporada 2027 do maior parque aquático do interior. Ingresso antecipado com até 25% off, pagamento Pix em segundos e barcode pronto pra catraca.</p>
+      <div class="hero-actions">
+        <a href="#pacotes" class="cta-primary">Ver pacotes →</a>
+        <a href="#atracoes" class="cta-glass">↓ Atrações inclusas</a>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Piscinas Térmicas</span><i>✺</i>
+        <span>Tobogã Saco Cheio</span><i>✺</i>
+        <span>Fazendinha</span><i>✺</i>
+        <span>Day Use</span><i>✺</i>
+        <span>Almoço incluso</span><i>✺</i>
+        <span>Estacionamento</span><i>✺</i>
+        <span>Piscinas Térmicas</span><i>✺</i>
+        <span>Tobogã Saco Cheio</span><i>✺</i>
+        <span>Fazendinha</span><i>✺</i>
+        <span>Day Use</span><i>✺</i>
+        <span>Almoço incluso</span><i>✺</i>
+        <span>Estacionamento</span><i>✺</i>
+      </div>
+    </div>
+  </section>
+
+  <div class="pkg-head reveal" id="pacotes">
+    <span class="eyebrow">Temporada 2027</span>
+    <h2>Três jeitos de curtir o Thermas.</h2>
+    <p>Escolha o pacote que combina com seu plano. Crianças até 6 anos pagam tarifa baby; idosos e estudantes têm meia-entrada com comprovação.</p>
+  </div>
+
+  <section class="pkgs">
+    <article class="pkg reveal">
+      <h3>Adulto</h3>
+      <div class="price">
+        <s>R$ 119,90</s>
+        <strong>R$ 89,90</strong>
+        <small>/dia</small>
+      </div>
+      <ul>
+        <li>Acesso a todas as piscinas e tobogãs</li>
+        <li>Reentrada no mesmo dia</li>
+        <li>Pagamento Pix em segundos</li>
+        <li>Cancelamento até 7 dias</li>
+      </ul>
+      <button>Comprar adulto →</button>
+    </article>
+
+    <article class="pkg is-featured reveal" style="transition-delay:80ms">
+      <span class="tag">Mais vendido</span>
+      <h3>Combo Família</h3>
+      <div class="price">
+        <s>R$ 239,80</s>
+        <strong>R$ 169,90</strong>
+        <small>/4 pessoas</small>
+      </div>
+      <ul>
+        <li>2 adultos + 2 crianças até 12 anos</li>
+        <li>Acesso a todas as atrações</li>
+        <li>Estacionamento incluso no combo</li>
+        <li>Brinde Fazendinha para as crianças</li>
+      </ul>
+      <button>Comprar combo →</button>
+    </article>
+
+    <article class="pkg reveal" style="transition-delay:160ms">
+      <h3>Day Use Premium</h3>
+      <div class="price">
+        <strong>R$ 219,90</strong>
+        <small>/pessoa</small>
+      </div>
+      <ul>
+        <li>Almoço completo no restaurante</li>
+        <li>Acesso à área VIP de descanso</li>
+        <li>1 bebida cortesia</li>
+        <li>Atendimento prioritário</li>
+      </ul>
+      <button>Comprar premium →</button>
+    </article>
+  </section>
+
+  <section class="strip reveal">
+    <h2>Pague agora, vá quando quiser.</h2>
+    <p>Ingresso válido por 12 meses. Remarque com 48h de antecedência sem custo. Pix aprovado em segundos.</p>
+    <a href="#pacotes" class="cta-primary">Comprar antecipado →</a>
+  </section>
+
+  <footer class="footer">
+    <div class="ft-grid">
+      <div>
+        <div class="brand" style="margin-bottom:12px"><span class="brand-mark" style="background:oklch(98% .005 80 / .14);color:var(--on-dark)">▲</span><strong style="color:var(--on-dark)">Barretos Country</strong></div>
+        <p>Sistema oficial de venda e validação de ingressos do Barretos Country Thermas Park.</p>
+      </div>
+      <div>
+        <span class="ft-label">Atendimento</span>
+        <a class="ft-link" href="mailto:atendimento.thermas@barretoscountry.com.br">atendimento.thermas@<wbr>barretoscountry.com.br</a>
+        <a class="ft-link" href="tel:+551733212324">(17) 3321-2324</a>
+      </div>
+      <div>
+        <span class="ft-label">Endereço</span>
+        <p>Av. Pedro Vicentini, 303<br>Barretos · SP · CEP 14785-100</p>
+        <p style="opacity:.62;font-size:12px;margin-top:2px">Aberto das 10h às 17h</p>
+      </div>
+      <div>
+        <span class="ft-label">Informações</span>
+        <a class="ft-link" href="#">Política de trocas</a>
+        <a class="ft-link" href="#">Regras de meia-entrada</a>
+        <a class="ft-link" href="#">Perguntas frequentes</a>
+      </div>
+    </div>
+    <div class="ft-bot">
+      <small>© 2026 GR Group · Todos os direitos reservados</small>
+      <small><a href="#">Termos</a> · <a href="#">Privacidade</a> · <a href="#">Cookies</a></small>
+    </div>
+  </footer>
+
+  <script>
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver((e) => e.forEach(x => x.isIntersecting && (x.target.classList.add('in'), obs.unobserve(x.target))), { threshold: 0.18, rootMargin: '0px 0px -64px 0px' });
+      document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    } else {
+      document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+    }
+  </script>
+</body>
+</html>

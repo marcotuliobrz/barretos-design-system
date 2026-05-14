@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day Use Premium · Barretos Country Thermas</title>
+  <meta name="description" content="Um dia completo no Barretos Country com almoço, descanso, atendimento prioritário e tudo o que o parque oferece.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&display=swap">
+  <style>
+    :root{--ink:#303A42;--ink-2:#4A5560;--ink-soft:#677380;--muted:#869099;--paper:#FBF6E7;--surface:#FEFCF4;--surface-2:#F4EEDE;--line:#E0D9C5;--primary:oklch(46% 0.140 277);--primary-strong:oklch(38% 0.130 277);--primary-soft:#E8EAF6;--aqua-deep:#1E3A6B;--sun:oklch(76% 0.170 65);--sun-strong:oklch(68% 0.190 55);--green:oklch(55% 0.155 152);--on-primary:#FAFBFE;--on-dark:#FAF5E6;--on-sun:#5C3A12;--font-ui:'Switzer',system-ui,sans-serif;--font-mono:'Geist Mono',monospace;--t-fast:120ms cubic-bezier(.2,.7,.3,1)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--paper);color:var(--ink);font-family:var(--font-ui);font-size:15px;-webkit-font-smoothing:antialiased}
+    h1,h2,h3{font-weight:700;letter-spacing:-0.025em;color:var(--ink)}
+    a{color:inherit;text-decoration:none}
+    img,svg{display:block;max-width:100%}
+    button{font:inherit;cursor:pointer;border:0}
+
+    .nav{position:sticky;top:0;z-index:30;background:color-mix(in oklch,var(--surface) 92%,transparent);backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line)}
+    .nav-in{width:min(100%,1120px);margin:0 auto;padding:12px 24px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:20px}
+    .brand{display:inline-flex;align-items:center;gap:10px;font-weight:700}
+    .brand-mark{width:32px;height:32px;display:grid;place-items:center;border-radius:10px;background:var(--primary-soft);color:var(--primary);font-weight:800}
+    .brand span{display:block;font-size:9px;text-transform:uppercase;letter-spacing:.10em;color:var(--muted);margin-top:1px}
+    .cta-pill{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;background:var(--primary);color:var(--on-primary);font-weight:700;font-size:13px;box-shadow:0 4px 14px oklch(46% .14 277 / .26)}
+    .cta-pill:hover{background:var(--primary-strong)}
+
+    /* Hero editorial (split layout: foto larga esquerda, copy direita) */
+    .hero{position:relative;overflow:hidden;background:var(--paper-2);min-height:clamp(540px,72vh,720px);display:grid;grid-template-columns:1.1fr 1fr;align-items:stretch}
+    .hero-photo{position:relative;background:url('https://static.wixstatic.com/media/c3cda1_ede2967b3f95467daff335b0321110dc~mv2.jpg/v1/fill/w_1600,h_1400,al_c,q_85,enc_auto/dayuse.jpg') center/cover}
+    .hero-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 55%,var(--paper) 100%);pointer-events:none}
+    .hero-copy{display:grid;align-content:center;padding:48px 56px;gap:18px;max-width:560px}
+    .hero-mark{display:inline-flex;align-items:center;gap:8px;width:max-content;padding:5px 12px;border-radius:999px;background:var(--primary-soft);color:var(--primary);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.10em}
+    .hero-copy h1{font-size:clamp(36px,5vw,64px);line-height:0.95;letter-spacing:-0.04em}
+    .hero-copy h1 span{display:block;opacity:0;transform:translateY(80px) scale(0.92);filter:blur(10px);animation:up 1300ms cubic-bezier(.16,.84,.32,1) forwards}
+    .hero-copy h1 span:nth-child(1){animation-delay:200ms}
+    .hero-copy h1 span:nth-child(2){animation-delay:380ms}
+    .hero-copy h1 em{font-style:normal;color:var(--sun-strong)}
+    @keyframes up{to{opacity:1;transform:none;filter:none}}
+    .hero-copy p{color:var(--ink-soft);font-size:17px;line-height:1.55;max-width:44ch}
+    .hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+    .cta-primary{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;background:var(--primary);color:var(--on-primary);font-weight:700;font-size:14px;box-shadow:0 12px 26px oklch(46% .14 277 / .30);transition:transform 120ms,background 120ms}
+    .cta-primary:hover{background:var(--primary-strong);transform:translateY(-1px)}
+    .cta-ghost{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 22px;border-radius:999px;background:var(--surface);color:var(--ink);border:1px solid var(--line);font-weight:600;font-size:13px}
+    .price-line{margin-top:10px;display:flex;align-items:baseline;gap:8px}
+    .price-line s{color:var(--muted);font-size:14px;text-decoration:line-through}
+    .price-line strong{font-family:var(--font-mono);font-size:38px;font-weight:600;color:var(--sun-strong);letter-spacing:-0.025em;font-variant-numeric:tabular-nums}
+    .price-line small{color:var(--muted);font-size:13px}
+
+    /* Reveal */
+    .reveal{opacity:0;transform:translateY(72px) scale(0.96);transition:opacity 900ms cubic-bezier(.16,.84,.32,1),transform 1100ms cubic-bezier(.16,.84,.32,1)}
+    .reveal.in{opacity:1;transform:none}
+    @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none}.hero-copy h1 span{opacity:1;transform:none;filter:none;animation:none}}
+
+    /* Inclusões — checklist editorial */
+    .incl{width:min(100%,1080px);margin:64px auto;padding:0 24px;display:grid;grid-template-columns:1fr 1.2fr;gap:64px;align-items:start}
+    .incl-side h2{font-size:clamp(28px,4vw,44px);line-height:1.05;letter-spacing:-0.03em}
+    .incl-side p{margin-top:12px;color:var(--ink-soft);font-size:16px;line-height:1.55;max-width:36ch}
+    .incl-list{display:grid;gap:18px}
+    .incl-item{display:grid;grid-template-columns:48px 1fr;gap:18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+    .incl-item:last-child{border-bottom:0}
+    .incl-num{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--primary-soft);color:var(--primary);font-family:var(--font-mono);font-weight:600;font-size:14px}
+    .incl-item strong{display:block;font-size:18px;letter-spacing:-0.01em;margin-bottom:4px}
+    .incl-item p{color:var(--ink-soft);font-size:14px;line-height:1.5;margin:0}
+
+    /* Galeria */
+    .gal{padding:32px 0 64px}
+    .gal-head{width:min(100%,1080px);margin:0 auto 28px;padding:0 24px;text-align:center;position:relative}
+    .gal-head::before{content:'';position:absolute;left:50%;top:-22px;transform:translateX(-50%);width:56px;height:16px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 16' fill='none'><path d='M0 8 C 9 0, 19 16, 28 8 C 37 0, 47 16, 56 8' stroke='%23ff9800' stroke-width='2.5' stroke-linecap='round'/></svg>") no-repeat center/contain}
+    .eyebrow{display:inline-block;padding:5px 12px;border-radius:999px;background:var(--primary-soft);color:var(--primary);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.10em}
+    .gal-head h2{margin-top:12px;font-size:clamp(24px,3.5vw,36px)}
+    .gal-grid{width:min(100%,1200px);margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:140px;gap:12px}
+    .tile{overflow:hidden;border-radius:14px;position:relative}
+    .tile .ph{width:100%;height:100%;background-size:cover;background-position:center;transition:transform 600ms cubic-bezier(.2,.7,.3,1)}
+    .tile:hover .ph{transform:scale(1.06)}
+    .t1{grid-column:span 3;grid-row:span 2}
+    .t2{grid-column:span 3;grid-row:span 1}
+    .t3{grid-column:span 2;grid-row:span 1}
+    .t4{grid-column:span 4;grid-row:span 2}
+    .t5{grid-column:span 2;grid-row:span 1}
+
+    /* Comparison strip */
+    .compare{width:min(100%,1080px);margin:0 auto 64px;padding:32px;border-radius:24px;background:var(--surface);border:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:32px}
+    .compare h3{font-size:14px;text-transform:uppercase;letter-spacing:.10em;color:var(--muted);margin-bottom:12px}
+    .compare ul{list-style:none;display:grid;gap:8px;color:var(--ink-2);font-size:14px;line-height:1.5}
+    .compare li{padding-left:24px;position:relative}
+    .compare li::before{content:'';position:absolute;left:0;top:6px;width:14px;height:14px;border-radius:50%;background:var(--surface-2);border:1px solid var(--line)}
+    .compare .yes li::before{content:'✓';background:#E8F5EB;border-color:transparent;color:var(--green);display:grid;place-items:center;font-size:10px;font-weight:700;top:4px;width:16px;height:16px}
+
+    /* CTA final */
+    .end{position:relative;overflow:hidden;isolation:isolate;margin:0 24px 24px;padding:64px 32px;border-radius:24px;background:linear-gradient(135deg,var(--aqua-deep) 0%,var(--primary) 100%);color:var(--on-dark);text-align:center}
+    .end::before{content:'';position:absolute;left:-40px;bottom:-60px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,color-mix(in oklch,var(--sun) 45%,transparent),transparent 65%);z-index:-1}
+    .end h2{color:var(--on-dark);font-size:clamp(28px,4.5vw,48px);line-height:1.05;max-width:18ch;margin:0 auto}
+    .end p{margin-top:12px;color:oklch(98% .005 80 / .85);font-size:15px;max-width:42ch;margin-left:auto;margin-right:auto}
+    .end .cta-primary{margin-top:20px}
+
+    /* Footer */
+    .footer{margin:0 24px 24px;padding:32px 28px 16px;border-radius:16px;background:var(--aqua-deep);color:oklch(98% .005 80 / .88)}
+    .ft-grid{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:24px;padding-bottom:24px;border-bottom:1px solid oklch(98% .005 80 / .12)}
+    .ft-grid p{color:oklch(98% .005 80 / .82);font-size:13px;line-height:1.55}
+    .ft-label{display:block;margin-bottom:4px;color:oklch(98% .005 80 / .56);font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.10em}
+    .ft-link{display:inline-block;padding:2px 0;color:oklch(98% .005 80 / .88);font-size:13px;font-weight:500}
+    .ft-link:hover{color:var(--on-dark);text-decoration:underline;text-underline-offset:3px}
+    .ft-bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:16px}
+    .ft-bot small{color:oklch(98% .005 80 / .58);font-size:11px}
+    .ft-bot a{color:oklch(98% .005 80 / .72);font-size:11px}
+
+    @media (max-width:1180px){
+      .hero{grid-template-columns:1fr;min-height:auto}
+      .hero-photo{height:300px}
+      .hero-copy{padding:32px 24px}
+      .incl{grid-template-columns:1fr;gap:32px}
+      .gal-grid{grid-auto-rows:120px;gap:8px}
+      .compare{grid-template-columns:1fr}
+    }
+    @media (max-width:720px){
+      .hero-copy h1{font-size:clamp(30px,9vw,48px)}
+      .hero-actions{flex-direction:column}
+      .hero-actions .cta-primary,.hero-actions .cta-ghost{width:100%;justify-content:center}
+      .gal-grid{grid-template-columns:repeat(2,1fr)}
+      .t1,.t2,.t3,.t4,.t5{grid-column:span 1;grid-row:span 1}
+      .t1{grid-column:span 2;grid-row:span 2}
+      .ft-grid{grid-template-columns:1fr;gap:16px}
+      .footer,.end{margin:0 16px 16px}
+    }
+  </style>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav-in">
+      <a class="brand"><span class="brand-mark">▲</span><div><strong>Barretos Country</strong><span>Day Use Premium</span></div></a>
+      <div></div>
+      <button class="cta-pill">Reservar dia →</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-photo"></div>
+    <div class="hero-copy">
+      <span class="hero-mark">Day Use Premium</span>
+      <h1>
+        <span>Um dia que vale</span>
+        <span>a <em>semana inteira.</em></span>
+      </h1>
+      <p>Acesso completo ao parque, almoço no restaurante, área VIP de descanso e atendimento prioritário. Quando o relógio bate 17h, você sai com a sensação de quem tirou férias num só dia.</p>
+      <div class="price-line">
+        <s>R$ 279,90</s>
+        <strong>R$ 219,90</strong>
+        <small>/pessoa · adulto</small>
+      </div>
+      <div class="hero-actions">
+        <button class="cta-primary">Reservar agora →</button>
+        <a href="#inclusoes" class="cta-ghost">Ver inclusões</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="incl reveal" id="inclusoes">
+    <div class="incl-side">
+      <span class="eyebrow">O que está incluso</span>
+      <h2 style="margin-top:12px">Tudo pronto. Você só chega.</h2>
+      <p>O Day Use Premium foi pensado pra quem quer ir, curtir e não pensar em mais nada. Nenhuma fila, nenhuma cobrança surpresa.</p>
+    </div>
+    <div class="incl-list">
+      <div class="incl-item"><div class="incl-num">01</div><div><strong>Almoço no restaurante</strong><p>Prato principal + entrada + sobremesa + 1 bebida. Cardápio executivo com opções vegetarianas e infantis.</p></div></div>
+      <div class="incl-item"><div class="incl-num">02</div><div><strong>Acesso à área VIP</strong><p>Espreguiçadeiras reservadas, toalha cortesia e ventilação climatizada para descanso entre as atrações.</p></div></div>
+      <div class="incl-item"><div class="incl-num">03</div><div><strong>Atendimento prioritário</strong><p>Entrada por catraca exclusiva e pulseira identificadora. Sem fila em piscinas com lotação.</p></div></div>
+      <div class="incl-item"><div class="incl-num">04</div><div><strong>Estacionamento incluso</strong><p>Vaga garantida no estacionamento principal. Sem custo adicional.</p></div></div>
+    </div>
+  </section>
+
+  <section class="gal">
+    <div class="gal-head reveal">
+      <span class="eyebrow">Galeria</span>
+      <h2>Como é a sua estadia.</h2>
+    </div>
+    <div class="gal-grid">
+      <div class="tile reveal t1"><div class="ph" style="background-image:url('https://static.wixstatic.com/media/dd4b2b_6f153f29198943f1a939f0ec4b51dafa~mv2.jpg/v1/fill/w_1200,h_900,al_c,q_85,enc_auto/g1.jpg')"></div></div>
+      <div class="tile reveal t2" style="transition-delay:80ms"><div class="ph" style="background-image:url('https://static.wixstatic.com/media/c3cda1_ede2967b3f95467daff335b0321110dc~mv2.jpg/v1/fill/w_1200,h_600,al_c,q_85,enc_auto/g2.jpg')"></div></div>
+      <div class="tile reveal t3" style="transition-delay:160ms"><div class="ph" style="background-image:url('https://static.wixstatic.com/media/c3cda1_a3d9dc669f604b65b8c27b1b6c7d93ef~mv2.jpg/v1/fill/w_900,h_600,al_c,q_85,enc_auto/g3.jpg')"></div></div>
+      <div class="tile reveal t4" style="transition-delay:240ms"><div class="ph" style="background-image:url('https://static.wixstatic.com/media/6dce7a_c11a1b73d824483ab1efce609f5f4ef3~mv2.png/v1/fill/w_1400,h_900,al_c,q_85,enc_auto/g4.png')"></div></div>
+      <div class="tile reveal t5" style="transition-delay:320ms"><div class="ph" style="background-image:url('https://static.wixstatic.com/media/c3cda1_15fef59bb5bc4d04970d0913359423eb~mv2.jpg/v1/fill/w_900,h_600,al_c,q_85,enc_auto/g5.jpg')"></div></div>
+    </div>
+  </section>
+
+  <section class="compare reveal">
+    <div>
+      <h3>Day Use Comum</h3>
+      <ul>
+        <li>Entrada padrão</li>
+        <li>Almoço à parte (R$ 60+)</li>
+        <li>Descanso em áreas comuns</li>
+        <li>Estacionamento opcional (R$ 30)</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Day Use Premium</h3>
+      <ul class="yes">
+        <li>Entrada VIP por catraca exclusiva</li>
+        <li>Almoço completo incluso</li>
+        <li>Espreguiçadeira reservada</li>
+        <li>Estacionamento garantido</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="end reveal">
+    <h2>Pronto pra esse dia?</h2>
+    <p>Pacote válido para qualquer data disponível em 2027. Cancele com 48h sem custo.</p>
+    <button class="cta-primary">Reservar Day Use Premium →</button>
+  </section>
+
+  <footer class="footer">
+    <div class="ft-grid">
+      <div>
+        <div class="brand" style="margin-bottom:12px"><span class="brand-mark" style="background:oklch(98% .005 80 / .14);color:var(--on-dark)">▲</span><strong style="color:var(--on-dark)">Barretos Country</strong></div>
+        <p>Day Use Premium · pacote oficial do Barretos Country Thermas Park.</p>
+      </div>
+      <div>
+        <span class="ft-label">Atendimento</span>
+        <a class="ft-link" href="mailto:atendimento.thermas@barretoscountry.com.br">atendimento.thermas@<wbr>barretoscountry.com.br</a>
+        <a class="ft-link" href="tel:+551733212324">(17) 3321-2324</a>
+      </div>
+      <div>
+        <span class="ft-label">Endereço</span>
+        <p>Av. Pedro Vicentini, 303<br>Barretos · SP · CEP 14785-100</p>
+      </div>
+      <div>
+        <span class="ft-label">Informações</span>
+        <a class="ft-link" href="#">Política de trocas</a>
+        <a class="ft-link" href="#">Cardápio do dia</a>
+        <a class="ft-link" href="#">Perguntas frequentes</a>
+      </div>
+    </div>
+    <div class="ft-bot">
+      <small>© 2026 GR Group</small>
+      <small><a href="#">Termos</a> · <a href="#">Privacidade</a> · <a href="#">Cookies</a></small>
+    </div>
+  </footer>
+
+  <script>
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver((e) => e.forEach(x => x.isIntersecting && (x.target.classList.add('in'), obs.unobserve(x.target))), { threshold: 0.18, rootMargin: '0px 0px -64px 0px' });
+      document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    } else {
+      document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+    }
+  </script>
+</body>
+</html>
